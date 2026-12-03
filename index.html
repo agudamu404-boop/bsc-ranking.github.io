@@ -211,9 +211,9 @@ body.public-view .page{margin-top:18px}
 (() => {
   // 部署前填写 Supabase 项目 URL、Publishable/anon key 和唯一管理员邮箱。
   // 只能使用 Publishable/anon key；绝对不要把 service_role/secret key 放进网页。
- const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY";
-const ADMIN_EMAIL = "agudamu404@gmail.com";
+  const SUPABASE_URL = "https://xpqyucwrdnjbiehbpsga.supabase.co/rest/v1/";
+  const SUPABASE_ANON_KEY = "sb_publishable_v_pgAVCqK1kLlFbb_r9gJQ_D58tF0EA";
+  const ADMIN_EMAIL = "agudamu404@gmail.com";
   const CLOUD_ENABLED = !!(window.supabase && SUPABASE_URL.startsWith("https://") &&
     !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_") &&
     !ADMIN_EMAIL.includes("YOUR_"));
